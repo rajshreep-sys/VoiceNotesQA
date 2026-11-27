@@ -1,9 +1,0 @@
-from ledger import get_all_notes
-
-notes = get_all_notes(limit=100)
-
-print("\nTOTAL NOTES:", len(notes))
-print("\nALL DATABASE CONTENTS:\n")
-
-for index, note in enumerate(notes, start=1):
-    print(f"{index}. {note['text']}")
